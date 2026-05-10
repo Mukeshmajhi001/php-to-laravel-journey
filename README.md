@@ -15,4 +15,7 @@ To master Laravel by building on my existing PHP/MySQL knowledge — covering ro
 php-to-laravel-journey/
 ├── day1
 |    └──basic file
+├── day2
+|    └── if_else
+|    └──Math_function
 
