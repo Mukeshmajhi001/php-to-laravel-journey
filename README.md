@@ -16,6 +16,8 @@ php-to-laravel-journey/
 ├── day1
 |    └──basic file
 ├── day2
-|    └── if_else
-|    └──Math_function
-
+|    └── if_else/
+|    └──Math_function/
+├── day3
+    └──logic_op/
+    └──loops/
