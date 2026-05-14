@@ -19,5 +19,8 @@ php-to-laravel-journey/
 |    └── if_else/
 |    └──Math_function/
 ├── day3
-    └──logic_op/
-    └──loops/
+|    └──logic_op/
+|    └──loops/
+├──day4
+    └── whileloop/
+    └── Array/
