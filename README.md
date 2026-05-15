@@ -22,5 +22,8 @@ php-to-laravel-journey/
 |    └──logic_op/
 |    └──loops/
 ├──day4
-    └── whileloop/
-    └── Array/
+|    └── whileloop/
+|   └── Array/
+├──day5
+    └──array_associate/
+    └──Associative.php
