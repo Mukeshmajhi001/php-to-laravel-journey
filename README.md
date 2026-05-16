@@ -25,5 +25,8 @@ php-to-laravel-journey/
 |    └── whileloop/
 |   └── Array/
 ├──day5
-    └──array_associate/
-    └──Associative.php
+|   └──array_associate/
+|   └──Associative.php
+├──day6
+    └── radio/
+    └── function/
